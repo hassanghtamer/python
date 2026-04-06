@@ -1,9 +1,4 @@
-import json
-
-# Step 1: استكشاف محتويات مكتبة math
-print(dir(json))
-# Step 3: طلب المساعدة عن وظيفة sqrt
-help(json.load)
+print ("hi")
 
 
 
